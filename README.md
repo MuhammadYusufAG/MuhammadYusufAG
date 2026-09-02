@@ -1,6 +1,8 @@
 # Halo semua! 
 Perkenalkan nama saya **Muhammad Yusuf Abdul Ghany**.<br>
 
+<!-- Any image aligned to the right. Beware the width -->
+<img width="55%" align="right" alt="Github" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />
 
 
 Jika kamu tertarik untuk berkenalan denganku, silakan ikuti akun [Linkedin](https://www.linkedin.com/in/muhammad-yusuf-abdul-ghany-b939b7288/) ku ya.

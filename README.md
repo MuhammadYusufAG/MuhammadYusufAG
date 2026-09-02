@@ -1,6 +1,3 @@
-# Halo semua! 
-Perkenalkan nama saya **Muhammad Yusuf Abdul Ghany**.<br>
-
 
 <h1 align="center">
   <span>
@@ -10,7 +7,7 @@ Perkenalkan nama saya **Muhammad Yusuf Abdul Ghany**.<br>
       width="35"
       style="vertical-align: middle;"
     />
-    I'm Caio!
+    I'm Muhammad Yusuf Abdul Ghany!
   </span>
 </h1>
 <div align="center"> 

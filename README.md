@@ -2,8 +2,7 @@
 
 <p align="center">
   <b>Information Systems Student · Aspiring Software Developer</b> · Building clean, useful things with code<br/>
-  <!-- TODO: ganti dengan kota/negara dan status kamu, mis. "Based in Indonesia 🇮🇩 · Open to internships & junior roles" -->
-  📍 Bekasi, Indonesia 🇮🇩 &nbsp;|&nbsp; 🟢 Open to work: internship / junior roles
+  📍 Bekasi, Indonesia 🇮🇩 &nbsp;|&nbsp; 🟢 Open to work: internship (junior developer)
 </p>
 
 <p align="center">
@@ -29,7 +28,7 @@ I'm focused on writing readable code, learning fast, and shipping projects that 
 - 🎓 **Background:** Information Systems student at Universitas Ipwija
 - 🔭 **Currently learning:** _(mis. TypeScript, Next.js, Docker, SQL)_
 - 🌱 **Working on:** _(proyek yang sedang kamu kerjakan)_
-- 🤝 **Looking for:** internship / junior developer opportunities and collaboration on open source
+- 🤝 **Looking for:** a junior developer internship (full-stack with React and Express) and open-source collaboration
 - 💬 **Ask me about:** _(topik yang kamu kuasai)_
 
 ## 🛠️ Tech Stack
@@ -79,6 +78,6 @@ I'm focused on writing readable code, learning fast, and shipping projects that 
 
 ## 📫 Let's Connect
 
-Open to internships, junior roles, and collaboration. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/muhammad-yusuf-abdul-ghany-b939b7288/) or [email](mailto:ghanyyusuf33@gmail.com).
+Open to internship opportunities as a junior developer, and to collaboration. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/muhammad-yusuf-abdul-ghany-b939b7288/) or [email](mailto:ghanyyusuf33@gmail.com).
 
 <p align="center"><i>Thanks for stopping by. If you like what you see, feel free to ⭐ a repo!</i></p>

@@ -3,7 +3,7 @@
 <p align="center">
   <b>Information Systems Student · Aspiring Software Developer</b> · Building clean, useful things with code<br/>
   <!-- TODO: ganti dengan kota/negara dan status kamu, mis. "Based in Indonesia 🇮🇩 · Open to internships & junior roles" -->
-  📍 Indonesia 🇮🇩 &nbsp;|&nbsp; 🟢 Open to work: internship / junior roles
+  📍 Bekasi, Indonesia 🇮🇩 &nbsp;|&nbsp; 🟢 Open to work: internship / junior roles
 </p>
 
 <p align="center">
@@ -37,15 +37,15 @@ I'm focused on writing readable code, learning fast, and shipping projects that 
 <!-- TODO: hapus ikon yang belum kamu kuasai, tambahkan yang kamu pakai. Daftar ikon: https://skillicons.dev -->
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,php,html,css" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=js,html,css" alt="Languages"/>
 
 **Frameworks & Libraries**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,laravel,tailwind" alt="Frameworks"/>
+<img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,express" alt="Frameworks"/>
 
-**Databases, Tools & Cloud**
+**Cloud, Messaging & Tools**
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,github,docker,linux,vscode,figma,vercel" alt="Tools"/>
+<img src="https://skillicons.dev/icons?i=aws,rabbitmq,git,github" alt="Tools"/>
 
 ## 🚀 Featured Projects
 

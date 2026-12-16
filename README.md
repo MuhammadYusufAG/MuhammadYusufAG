@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Muhammad Yusuf Abdul Ghany 👋</h1>
 
 <p align="center">
-  <b>Aspiring Software Developer</b> · Building clean, useful things with code<br/>
+  <b>Information Systems Student · Aspiring Software Developer</b> · Building clean, useful things with code<br/>
   <!-- TODO: ganti dengan kota/negara dan status kamu, mis. "Based in Indonesia 🇮🇩 · Open to internships & junior roles" -->
   📍 Indonesia 🇮🇩 &nbsp;|&nbsp; 🟢 Open to work: internship / junior roles
 </p>
@@ -26,7 +26,7 @@ I'm a developer who enjoys turning ideas into working software, from the first l
 I'm focused on writing readable code, learning fast, and shipping projects that solve real problems.
 
 <!-- TODO: edit sesuai kenyataan -->
-- 🎓 **Background:** _(jurusan / kampus / bootcamp kamu)_
+- 🎓 **Background:** Information Systems student at Universitas Ipwija
 - 🔭 **Currently learning:** _(mis. TypeScript, Next.js, Docker, SQL)_
 - 🌱 **Working on:** _(proyek yang sedang kamu kerjakan)_
 - 🤝 **Looking for:** internship / junior developer opportunities and collaboration on open source

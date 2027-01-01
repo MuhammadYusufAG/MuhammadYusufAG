@@ -18,11 +18,13 @@ const lines = (str, x, y, { size, width, max, gap }) =>
   wrap(clean(str), width * SIZE / size, max).map((l, i) => text(l, x, y + i * gap, C.body, { size })).join('');
 const number = (n) => n.toLocaleString('id-ID');
 
-export function aboutCard({ user, avatar, about, stats }) {
+export function aboutCard({ user, avatar, about, status, stats }) {
   let s = heading('About', 28, 42);
   s += text(user.name, 28, 82, C.title, { size: 28, weight: 600 });
   s += lines(about, 28, 112, { size: 16, width: 620, max: 2, gap: 24 });
-  s += text(`${user.followers} followers · ${user.public_repos} repo · di GitHub sejak ${user.created_at.slice(0, 4)}`, 28, 166, C.dim, { size: 14 });
+  if (status) s += text(status, 28, 166, C.green, { size: 14, weight: 600 });
+  const metaX = status ? 28 + Math.ceil(textWidth(status, 14)) + 16 : 28;
+  s += text(`${user.followers} followers · ${user.public_repos} repo · di GitHub sejak ${user.created_at.slice(0, 4)}`, metaX, 166, C.dim, { size: 14 });
   s += `<rect x="724" y="38" width="108" height="108" fill="#ffffff"/><image x="728" y="42" width="100" height="100" href="${avatar}"/>`;
   s += `<path stroke="${C.line}" d="M0 190.5h860"/>`;
   stats.forEach(([value, label], i) => {

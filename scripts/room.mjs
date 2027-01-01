@@ -9,7 +9,8 @@ const USER = 'MuhammadYusufAG';
 const CITY = { name: 'Bekasi', lat: -6.245, lon: 106.996, tz: 'Asia/Jakarta', adm4: '32.75.04.1002' }; // adm4: Kelurahan Margajaya, Bekasi Selatan
 const MAX_COMMITS = 8;
 const SIGN = 'Muhammad Yusuf'; // papan nama di dinding
-const ABOUT = 'Membuat aplikasi web dengan React, Express, dan Supabase, juga Java dengan Spring Boot.';
+const ABOUT = 'Mahasiswa Sistem Informasi di Universitas Ipwija. Membuat aplikasi web dengan React, Express, dan Supabase, juga Java dengan Spring Boot.';
+const STATUS = 'Mencari magang junior developer'; // kosongkan ('') kalau sudah tidak mencari
 const PROJECTS = [
   { repo: 'e-commerce-erp', title: 'E-commerce + ERP', color: '#f0c14b', desc: 'Toko online fashion yang terhubung ke sistem stok, pengiriman, dan keuangan.' },
   { repo: 'pixelforce', title: 'PixelForge', color: '#4f9fe8', desc: 'Konversi banyak gambar ke WebP, GIF, atau SVG langsung di browser, tanpa mengunggah file.' },
@@ -199,7 +200,7 @@ async function loadCards(repos) {
   const activity = parseCalendar(html);
   return {
     about: aboutCard({
-      user, about: ABOUT,
+      user, about: ABOUT, status: STATUS,
       avatar: `data:${avatar.headers.get('content-type')};base64,${Buffer.from(await avatar.arrayBuffer()).toString('base64')}`,
       stats: [[commits.total_count, 'Commit'], [pulls.total_count, 'Pull request'], [user.public_repos, 'Repo publik'], [activity.best, 'Hari streak terbaik']],
     }),

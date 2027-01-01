@@ -6,7 +6,24 @@ Jendela menampilkan cuaca Bekasi dari [BMKG](https://www.bmkg.go.id), monitor be
 
 [LinkedIn](https://www.linkedin.com/in/muhammad-yusuf-abdul-ghany-b939b7288/) · [Toko online](https://e-commerce-erp-lc2p.vercel.app/) · [PixelForge](https://pixelforce.vercel.app)
 
-<img src="assets/about.svg" width="100%" alt="Muhammad Yusuf Abdul Ghany membuat aplikasi web dengan React, Express, dan Supabase, juga Java dengan Spring Boot" />
+<img src="assets/about.svg" width="100%" alt="Muhammad Yusuf Abdul Ghany, mahasiswa Sistem Informasi di Universitas Ipwija yang sedang mencari magang junior developer. Membuat aplikasi web dengan React, Express, dan Supabase, juga Java dengan Spring Boot" />
+
+### Untuk rekruter
+
+Saya mahasiswa Sistem Informasi di Universitas Ipwija, tinggal di Bekasi, dan sedang mencari **magang junior developer**, terutama full-stack dengan React dan Express. Cara tercepat menghubungi saya lewat [LinkedIn](https://www.linkedin.com/in/muhammad-yusuf-abdul-ghany-b939b7288/).
+
+| Bidang | Yang saya pakai | Contohnya di |
+|---|---|---|
+| Frontend | React, Tailwind CSS, Vite | [E-commerce + ERP](https://github.com/MuhammadYusufAG/e-commerce-erp), [PixelForge](https://github.com/MuhammadYusufAG/pixelforce) |
+| Backend | Node.js, Express, Java, Spring Boot | [E-commerce + ERP](https://github.com/MuhammadYusufAG/e-commerce-erp), [UNIP Market](https://github.com/MuhammadYusufAG/umkm_mahasiswa) |
+| Database | PostgreSQL (Supabase), MySQL | [E-commerce + ERP](https://github.com/MuhammadYusufAG/e-commerce-erp), [UNIP Market](https://github.com/MuhammadYusufAG/umkm_mahasiswa) |
+| Deploy dan CI | Vercel, GitHub Actions | [E-commerce + ERP](https://github.com/MuhammadYusufAG/e-commerce-erp) |
+
+**Kalau hanya sempat melihat satu proyek, lihat E-commerce + ERP** ([demo](https://e-commerce-erp-lc2p.vercel.app/) · [kode](https://github.com/MuhammadYusufAG/e-commerce-erp)), proyek Kerja Praktek saya:
+
+- Alur belanja lengkap, dari katalog dan keranjang sampai checkout COD dan QRIS, retur, dan promo.
+- Panel admin untuk pesanan, stok, pengiriman, keuangan, dan CRM.
+- Bukti bayar dibaca dengan OCR di browser untuk membantu admin memeriksanya.
 
 ### Projects
 

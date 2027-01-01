@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/room.svg" width="100%" alt="Kamar pixel art milik Muhammad Yusuf: cuaca Bogor di jendela, commit terbaru di monitor, buku tech stack di rak dan lemari, dan kucing oranye yang sedang tidur" />
+  <img src="assets/room.svg" width="100%" alt="Kamar pixel art milik Muhammad Yusuf: cuaca Bekasi di jendela, commit terbaru di monitor, buku tech stack di rak dan lemari, dan kucing oranye yang sedang tidur" />
 </p>
 
-Jendela menampilkan cuaca Bogor dari [BMKG](https://www.bmkg.go.id), monitor berisi commit terbaru saya, dan setiap buku adalah teknologi yang saya pakai di repo publik. Kucingnya tidur terus.
+Jendela menampilkan cuaca Bekasi dari [BMKG](https://www.bmkg.go.id), monitor berisi commit terbaru saya, dan setiap buku adalah teknologi yang saya pakai di repo publik. Kucingnya tidur terus.
 
 [LinkedIn](https://www.linkedin.com/in/muhammad-yusuf-abdul-ghany-b939b7288/) · [Toko online](https://e-commerce-erp-lc2p.vercel.app/) · [PixelForge](https://pixelforce.vercel.app)
 

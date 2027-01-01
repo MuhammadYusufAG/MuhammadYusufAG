@@ -6,7 +6,7 @@ import { aboutCard, activityCard, projectCard } from './cards.mjs';
 import { clean, fit, fontFaces, rect, sprite, text, textWidth, wrap } from './draw.mjs';
 
 const USER = 'MuhammadYusufAG';
-const CITY = { name: 'Bogor', lat: -6.595, lon: 106.816, tz: 'Asia/Jakarta', adm4: '32.71.03.1001' }; // adm4: Kelurahan Gudang, Bogor Tengah
+const CITY = { name: 'Bekasi', lat: -6.245, lon: 106.996, tz: 'Asia/Jakarta', adm4: '32.75.04.1002' }; // adm4: Kelurahan Margajaya, Bekasi Selatan
 const MAX_COMMITS = 8;
 const SIGN = 'Muhammad Yusuf'; // papan nama di dinding
 const ABOUT = 'Membuat aplikasi web dengan React, Express, dan Supabase, juga Java dengan Spring Boot.';
@@ -264,16 +264,19 @@ function windowView({ code, day }) {
   if (kind !== 'clear') s += cloud(x + 6, y + 6, cc, 'cloud a') + cloud(x + 40, y + 13, cc, 'cloud b');
   if (grey) s += cloud(x + 24, y + 2, day ? '#c3ced6' : '#39415a', 'cloud b') + cloud(x + 52, y + 3, cc, 'cloud a');
 
-  // Gunung Salak
+  // gedung-gedung kota: [x, lebar, tinggi]
   const far = day ? (grey ? '#7f929a' : '#6f9fb0') : '#1f2a46';
   const near = day ? (grey ? '#567564' : '#4c8a5c') : '#17263a';
-  const peaks = [[20, 20], [34, 24], [49, 17]];
-  let dFar = '';
-  for (let i = 0; i < w; i++) {
-    const top = Math.round(Math.max(...peaks.map(([p, ph]) => ph - Math.abs(i - p) * 0.75), 5));
-    dFar += `M${x + i} ${y + h - 6 - top}h1v${top + 6}h-1z`;
-  }
-  s += `<path fill="${far}" d="${dFar}"/>`;
+  const farLit = day ? (grey ? '#9fb0b7' : '#a5cbd6') : '#e8b95c';
+  const towers = [[1, 8, 19], [10, 7, 27], [18, 10, 16], [29, 6, 31], [39, 9, 22], [49, 7, 29], [57, 9, 18], [67, 7, 25]];
+  towers.forEach(([tx, tw, th], k) => {
+    const top = y + h - th;
+    s += rect(x + tx, top, tw, th, far);
+    if (k % 3 === 0) s += rect(x + tx + Math.floor(tw / 2), top - 3, 1, 3, far);
+    for (let wy = 2; wy < th - 9; wy += 3) for (let wx = 1; wx < tw - 1; wx += 2) {
+      if (day || (k * 5 + wy * 3 + wx * 7) % 4 === 0) s += rect(x + tx + wx, top + wy, 1, 1, farLit);
+    }
+  });
   let dNear = '';
   for (let i = 0; i < w; i++) {
     const t = Math.round(8 + 2.5 * Math.sin(i / 7) + (i % 5 === 0 ? 1 : 0));
@@ -371,7 +374,7 @@ export function render(data) {
   s += rect(sx + 1, -16, sw, 15, '#000000', 'opacity=".25"') + rect(sx, -17, sw, 15, '#f4ead6') + rect(sx, -3, sw, 1, '#cdbfa5');
   s += rect(sx + 2, -15, 1, 1, '#8b7a5e') + rect(sx + sw - 3, -15, 1, 1, '#8b7a5e');
   s += text(SIGN, 171, -6.2, '#3a2a22', { size: 9, weight: 600, extra: 'text-anchor="middle"' });
-  // jam dinding: waktu Bogor saat gambar dibuat
+  // jam dinding: waktu Bekasi (WIB) saat gambar dibuat
   const wib = new Date(Date.now() + 7 * 3600e3), minutes = wib.getUTCHours() * 60 + wib.getUTCMinutes();
   const hand = (deg, len, color) => `<path shape-rendering="auto" stroke="${color}" stroke-linecap="round" d="M53 -8v-${len}" transform="rotate(${deg} 53 -8)"/>`;
   s += rect(48, -17, 10, 18, woodDark) + rect(44, -13, 18, 10, woodDark) + rect(46, -15, 14, 14, woodDark) + rect(48, -15, 10, 14, '#f4ead6') + rect(46, -13, 14, 10, '#f4ead6');
